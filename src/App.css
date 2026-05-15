@@ -1,0 +1,104 @@
+/* src/App.css */
+
+/* Main Layout */
+.main-layout {
+  min-height: calc(100vh - 80px);
+}
+
+/* Search Bar */
+.search-bar input {
+  transition: border-color 0.3s ease;
+}
+
+/* Category Title */
+.category-title {
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+}
+
+/* Cart Item */
+.cart-item {
+  transition: background-color 0.2s;
+}
+
+.cart-item:hover {
+  background-color: #f9f9f7;
+}
+
+/* Payment Cards */
+.pay-card {
+  transition: all 0.2s ease;
+}
+
+.pay-card:hover {
+  border-color: #E65C00;
+  transform: translateY(-2px);
+}
+
+/* Success Modal */
+.success-modal {
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .cart-sidebar {
+    position: fixed;
+    right: -400px;
+    top: 0;
+    bottom: 0;
+    width: 380px;
+    z-index: 60;
+    border-radius: 0;
+    max-height: 100vh;
+  }
+  
+  .cart-sidebar.open {
+    right: 0;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .modal-overlay,
+  .header,
+  .cart-sidebar {
+    display: none !important;
+  }
+  
+  .success-modal {
+    box-shadow: none;
+    transform: none;
+    position: static;
+    max-width: 100%;
+  }
+}
+/* src/App.css */
+
+/* Improve Category Title */
+.category-title {
+  color: #444;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Price Highlight */
+.item-price {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+/* Empty Cart */
+.cart-empty {
+  opacity: 0.7;
+}
+
+/* Better Cart Items */
+.cart-item {
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 1.25rem;
+}
